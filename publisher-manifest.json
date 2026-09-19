@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "be7e7bf432850f8ad381de48",
+  "owner": "kbhmnhxuf",
+  "repo": "page-55e16d440c167c5c34ffde12",
+  "title": "可莉云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "55e16d440c167c5c34ffde12",
+      "a": "可莉云",
+      "b": "clash verge下载",
+      "entity": "可莉云",
+      "brand": "可莉云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "c9ccd3f3ea2813c4b8fe99c1b438eca8eba188c33fe521f7455c65af17d66738",
+      "content": {
+        "primary_entity": "可莉云",
+        "keyword1": "可莉云",
+        "keyword2": "clash verge下载",
+        "content": {
+          "AI_DESCRIPTION": "，可莉云提供覆盖基础、旗舰与团队三档的海外加速订阅，月付与年付灵活可选。基础版每月15元含100GB流量，旗舰版每月35元含300GB流量并支持5台设备，团队版每月85元含1000GB流量与20台设备。按年付分别约150元、350元与850元，适合家庭、个人多设备及小型团队按需选择。",
+          "AI_HERO_SUBTITLE": "三档订阅灵活匹配设备需求",
+          "AI_HERO_INTRO": "可莉云面向需要跨境网络加速的用户，提供基础版、旗舰版与团队版三档订阅。流量从每月100GB到1000GB，设备数从3台到20台，年付价格约为月付十个月总额。根据日常用途与在线设备数量挑选合适档位即可。",
+          "AI_VISUAL_TITLE": "按设备与流量选择订阅",
+          "AI_HIGHLIGHT_1": "旗舰版300GB月流量",
+          "AI_HIGHLIGHT_2": "团队版支持20台设备",
+          "AI_HIGHLIGHT_3": "年付约省两个月费用",
+          "AI_FEATURES_TITLE": "订阅与设备匹配要点",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路三方面对比，选出与使用场景相符的档位。",
+          "AI_FEATURE_TITLE_1": "流量按需选档",
+          "AI_FEATURE_TEXT_1": "基础版100GB适合轻度浏览，旗舰版300GB覆盖高清与游戏，团队版1000GB适合多成员共享。",
+          "AI_FEATURE_TITLE_2": "设备数量对应",
+          "AI_FEATURE_TEXT_2": "3台、5台、20台三档分别对应单人多设备、家庭共享与小型团队协作场景。",
+          "AI_FEATURE_TITLE_3": "订阅周期与折扣",
+          "AI_FEATURE_TEXT_3": "月付灵活切换，年付价格约为月付总额的十个月费用，长期使用可选年付锁定成本。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_PLANS_INTRO": "基础版¥15/月含100GB与3台设备，旗舰版¥35/月含300GB、5台设备与IPLC专线，团队版¥85/月含1000GB、20台设备与专属节点。年付分别约¥150、¥350、¥850。",
+          "AI_GUIDE_TITLE": "三步开始使用",
+          "AI_GUIDE_INTRO": "先确定订阅档位，再核对自己设备数量与用途，最后按客户端文档完成订阅配置。",
+          "AI_STEP_TITLE_1": "选择订阅档位",
+          "AI_STEP_TEXT_1": "根据每月流量需求与同时在线的设备数量，从基础版、旗舰版或团队版中选出合适的一档。",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与网络环境，确保所选档位支持的设备数量满足日常使用。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端的文档导入订阅链接，完成后即可在所选设备上使用可莉云的加速服务。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLIENTS_INTRO": "Windows、macOS、Android、iOS 等系统可选用各自适配的客户端，导入订阅后按文档完成配置，未逐一验证全部平台兼容性。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选对档位轻松加速",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑选可莉云订阅档位，按客户端文档完成配置即可开始使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_QUESTION_1": "可莉云套餐可以随时升级吗？",
+          "AI_FAQ_ANSWER_1": "支持在已有订阅基础上选择更高层级套餐，升级后流量额度与设备数量按新套餐执行，具体差额处理以购买记录中的说明为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时在几台设备使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版为5台，团队版为20台。超出限制的设备需要等待其他设备下线或选择更高层级套餐。",
+          "AI_FAQ_QUESTION_3": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_3": "年付相当于一次性支付全年费用，折算到每月单价更低。基础版年付¥150，旗舰版年付¥350，团队版年付¥850，权益与对应月付套餐一致。",
+          "AI_FAQ_QUESTION_4": "旗舰版和基础版的线路有区别吗？",
+          "AI_FAQ_ANSWER_4": "旗舰版使用IPLC专线并针对游戏加速优化，支持全节点原生流媒体解锁；基础版使用普通线路节点池并解锁基础流媒体，适合日常浏览与轻量使用。",
+          "AI_FAQ_QUESTION_5": "团队版是否支持多人管理？",
+          "AI_FAQ_ANSWER_5": "团队版提供20台设备同时在线、VIP专属高带宽节点与专属客户经理服务，并支持企业定制路由，适合小组或公司统一配置使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "014def385e1b934fa55fd92bb97f08af45aff2ac87b05bd6ddd3abed298dcb49",
+    "sitemap.xml": "5e93b8b5febabc9763453feb7150ca8a5d2778bb3661b1c11a50d795cdd741bd",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "12e8e46e419b71062dce7c652c4613a47f0d0f29d6194cd63bd05fe0bbbb5468"
+}
